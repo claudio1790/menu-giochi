@@ -9,13 +9,13 @@
     
     <style>
         :root {
-            --bg-color: #fbf7f0;
+            --bg-color: #f4f7f2;
             --card-bg: #ffffff;
-            --text-main: #1b2a4a;
-            --text-muted: #4a5c7a;
-            --primary: #c2410c; /* Terracotta / Ocra bruciata */
-            --primary-hover: #9a3412;
-            --accent-teal: #0f3d5e; /* Blu Oceano / Avventura Profondo */
+            --text-main: #1c3124;
+            --text-muted: #4b6354;
+            --primary: #2e6f40; /* Verde Bosco Intenso */
+            --primary-hover: #1e4d2b;
+            --accent-teal: #1b4332; /* Verde Abete Profondo */
             --border-radius: 12px;
             
             /* Difficulty Colors */
@@ -23,9 +23,9 @@
             --yellow: #eab308;
             --orange: #ea580c;
             
-            --shadow-sm: 0 4px 12px rgba(15, 61, 94, 0.08);
-            --shadow-md: 0 8px 24px rgba(15, 61, 94, 0.14);
-            --shadow-lg: 0 12px 28px rgba(15, 61, 94, 0.18);
+            --shadow-sm: 0 4px 12px rgba(27, 67, 50, 0.08);
+            --shadow-md: 0 8px 24px rgba(27, 67, 50, 0.14);
+            --shadow-lg: 0 12px 28px rgba(27, 67, 50, 0.18);
         }
 
         * {
@@ -36,11 +36,11 @@
 
         body {
             font-family: "Poppins", sans-serif;
-            background-color: #f6efe2;
-            /* Sfondo con l'immagine illustrata a tema viaggio indicata dall'utente */
+            background-color: #f4f7f2;
+            /* Sfondo personalizzato con velatura leggera per mantenere la leggibilità */
             background-image: 
-                linear-gradient(rgba(246, 239, 226, 0.86), rgba(246, 239, 226, 0.86)),
-                url("https://static.vecteezy.com/ti/vecteur-libre/p1/5217634-ensemble-de-voyage-doodle-elements-colores-illustrationle-dans-style-dessine-a-la-main-vecteur-libre-vectoriel.jpg");
+                linear-gradient(rgba(244, 247, 242, 0.72), rgba(244, 247, 242, 0.72)),
+                url("https://i.pinimg.com/736x/e7/77/ca/e777ca48052f786e8142fd23056e42b8.jpg");
             background-repeat: repeat;
             background-size: 420px auto;
             background-attachment: fixed;
@@ -64,83 +64,25 @@
             align-items: center;
             justify-content: center;
             gap: 14px;
-            text-shadow: 0 2px 8px rgba(15, 61, 94, 0.12);
+            text-shadow: 0 2px 8px rgba(27, 67, 50, 0.12);
         }
 
-        h1 .icon-compass {
-            color: #c2410c; /* Terracotta intenso */
-            background: #ffedd5;
+        h1 .icon-leaf {
+            color: #2e6f40; /* Verde Bosco */
+            background: #dcfce7;
             padding: 10px;
             border-radius: 50%;
             font-size: 1.8rem;
-            box-shadow: 0 3px 8px rgba(194, 65, 12, 0.25);
+            box-shadow: 0 3px 8px rgba(46, 111, 64, 0.25);
         }
 
-        h1 .icon-map {
-            color: #0d9488; /* Verde Smeraldo / Laguna */
-            background: #ccfbf1;
+        h1 .icon-paw {
+            color: #9a5b25; /* Marrone Terra / Fauna */
+            background: #fef3c7;
             padding: 10px;
             border-radius: 50%;
             font-size: 1.8rem;
-            box-shadow: 0 3px 8px rgba(13, 148, 136, 0.25);
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: "Poppins", sans-serif;
-            background-color: #fbf7f0;
-            /* Sfondo con l'immagine esatta adattata alla larghezza della pagina */
-            background-image: 
-                linear-gradient(rgba(251, 247, 240, 0.84), rgba(251, 247, 240, 0.84)),
-                url("https://static.vecteezy.com/ti/vecteur-libre/p1/5217634-ensemble-de-voyage-doodle-elements-colores-illustrationle-dans-style-dessine-a-la-main-vecteur-libre-vectoriel.jpg");
-            background-repeat: repeat-y;
-            background-position: top center;
-            background-size: 100% auto;
-            background-attachment: fixed;
-            color: var(--text-main);
-            padding: 20px 15px 40px 15px;
-            line-height: 1.5;
-        }
-
-        .header-container {
-            max-width: 1000px;
-            margin: 0 auto 25px auto;
-            text-align: center;
-        }
-
-        h1 {
-            font-size: 2.6rem;
-            font-weight: 700;
-            color: var(--accent-teal);
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 14px;
-            text-shadow: 0 2px 8px rgba(15, 61, 94, 0.12);
-        }
-
-        h1 .icon-compass {
-            color: #c2410c; /* Terracotta intenso */
-            background: #ffedd5;
-            padding: 10px;
-            border-radius: 50%;
-            font-size: 1.8rem;
-            box-shadow: 0 3px 8px rgba(194, 65, 12, 0.25);
-        }
-
-        h1 .icon-map {
-            color: #0d9488; /* Verde Smeraldo / Laguna */
-            background: #ccfbf1;
-            padding: 10px;
-            border-radius: 50%;
-            font-size: 1.8rem;
-            box-shadow: 0 3px 8px rgba(13, 148, 136, 0.25);
+            box-shadow: 0 3px 8px rgba(154, 91, 37, 0.25);
         }
 
         .subtitle {
@@ -160,7 +102,7 @@
             margin: 20px auto 30px auto;
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(15, 61, 94, 0.25);
+            border: 1px solid rgba(46, 111, 64, 0.25);
             color: var(--text-main);
             padding: 12px 24px;
             border-radius: 30px;
@@ -195,7 +137,7 @@
             padding: 24px;
             border-radius: var(--border-radius);
             box-shadow: var(--shadow-md);
-            border: 1px solid rgba(217, 119, 6, 0.25);
+            border: 1px solid rgba(46, 111, 64, 0.25);
         }
 
         .search-bar {
@@ -224,7 +166,7 @@
 
         .search-bar input:focus {
             border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+            box-shadow: 0 0 0 3px rgba(46, 111, 64, 0.2);
         }
 
         .filters-grid {
@@ -487,80 +429,164 @@
         }
 
         .no-results i {
-            font-size: 3rem;
+            font-size: 2.5rem;
+            color: var(--primary);
             margin-bottom: 12px;
-            color: #cbd5e0;
+            display: block;
         }
 
-        /* Timbro di viaggio vintage in sovrapposizione in alto a destra */
-        .travel-stamp {
+        /* Impronte di animale in sovraimpressione nell'angolo in alto a destra */
+        .paw-prints-overlay {
             position: fixed;
-            top: 18px;
-            right: 22px;
-            width: 145px;
-            height: 145px;
-            z-index: 50;
+            top: 10px;
+            right: 12px;
+            width: 220px;
+            height: 220px;
             pointer-events: none;
-            opacity: 0.72;
-            transform: rotate(14deg);
-            filter: drop-shadow(0 2px 4px rgba(15, 61, 94, 0.15));
-            transition: transform 0.3s ease;
+            z-index: 50;
+            opacity: 0.24;
+            color: #4a3520;
+            filter: drop-shadow(0 1px 2px rgba(255, 255, 255, 0.5));
         }
 
-        @media (max-width: 768px) {
-            .travel-stamp {
-                width: 95px;
-                height: 95px;
-                top: 10px;
-                right: 10px;
-                opacity: 0.45;
+        @media (max-width: 640px) {
+            .paw-prints-overlay {
+                width: 145px;
+                height: 145px;
+                opacity: 0.18;
             }
+        }
+
+        /* Animazione foglie che cadono */
+        .falling-leaves-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 40;
+            overflow: hidden;
+        }
+
+        .falling-leaf {
+            position: absolute;
+            top: -40px;
+            opacity: 0.65;
+            animation: fallAndSway linear infinite;
+            will-change: transform;
+        }
+
+        @keyframes fallAndSway {
+            0% {
+                transform: translateY(-40px) translateX(0px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.65;
+            }
+            50% {
+                transform: translateY(50vh) translateX(35px) rotate(180deg);
+            }
+            90% {
+                opacity: 0.65;
+            }
+            100% {
+                transform: translateY(108vh) translateX(-25px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Animazione animali che attraversano la pagina */
+        .roaming-animals-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 45;
+            overflow: hidden;
+        }
+
+        .roaming-animal {
+            position: fixed;
+            will-change: transform;
+            filter: drop-shadow(0 4px 8px rgba(27, 67, 50, 0.2));
+        }
+
+        .roaming-animal-inner {
+            width: 100%;
+            height: 100%;
+            transform-origin: center bottom;
+        }
+
+        .roaming-animal.hop .roaming-animal-inner {
+            animation: animalHop 0.65s ease-in-out infinite;
+        }
+
+        .roaming-animal.flutter .roaming-animal-inner {
+            animation: animalFlutter 1.4s ease-in-out infinite;
+        }
+
+        @keyframes animalHop {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-14px) rotate(-6deg); }
+        }
+
+        @keyframes animalFlutter {
+            0%, 100% { transform: translateY(0) rotate(-4deg) scaleY(1); }
+            25% { transform: translateY(-16px) rotate(5deg) scaleY(0.86); }
+            50% { transform: translateY(-6px) rotate(-3deg) scaleY(1); }
+            75% { transform: translateY(-20px) rotate(6deg) scaleY(0.86); }
         }
     </style>
 </head>
 <body>
 
-<!-- Timbro di Viaggio in sovrapposizione -->
-<div class="travel-stamp" aria-hidden="true">
-    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-            <!-- Maschera effetto inchiostro leggermente consumato -->
-            <filter id="ink-texture" x="-5%" y="-5%" width="110%" height="110%">
-                <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
-                <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
-            </filter>
-            <path id="topArc" d="M 32,100 A 68,68 0 1,1 168,100" fill="none"/>
-            <path id="bottomArc" d="M 168,100 A 68,68 0 1,1 32,100" fill="none"/>
-        </defs>
-        <g filter="url(#ink-texture)" stroke="#c2410c" fill="none">
-            <!-- Cerchi concentrici del timbro -->
-            <circle cx="100" cy="100" r="90" stroke-width="4" stroke-dasharray="14 4 3 4"/>
-            <circle cx="100" cy="100" r="81" stroke-width="1.8"/>
-            <circle cx="100" cy="100" r="54" stroke-width="2" stroke-dasharray="6 3"/>
+<!-- Contenitore per le foglie che cadono in modo continuo -->
+<div class="falling-leaves-container" id="fallingLeavesContainer" aria-hidden="true"></div>
 
-            <!-- Testo curvo superiore e inferiore -->
-            <text fill="#c2410c" stroke="none" font-family="Poppins, sans-serif" font-size="13.5" font-weight="700" letter-spacing="3.2">
-                <textPath href="#topArc" startOffset="50%" text-anchor="middle">★ PASSAPORTO ★</textPath>
-            </text>
-            <text fill="#c2410c" stroke="none" font-family="Poppins, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">
-                <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">ESPLORATORE</textPath>
-            </text>
+<!-- Contenitore per gli animali che attraversano a rotazione la pagina -->
+<div class="roaming-animals-container" id="roamingAnimalsContainer" aria-hidden="true"></div>
 
-            <!-- Riquadro centrale data/rotta -->
-            <rect x="44" y="84" width="112" height="32" rx="4" fill="#fbf7f0" fill-opacity="0.7" stroke="#0f3d5e" stroke-width="2.2"/>
-            <text x="100" y="104" fill="#0f3d5e" stroke="none" font-family="Poppins, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.5">IN VIAGGIO</text>
-
-            <!-- Aereo stilizzato in alto -->
-            <path d="M100 50 L104 62 L118 67 L118 70 L104 68 L104 75 L109 78 L109 80 L100 78 L91 80 L91 78 L96 75 L96 68 L82 70 L82 67 L96 62 Z" fill="#0f3d5e" stroke="none"/>
-
-            <!-- Stelle decorative in basso -->
-            <text x="100" y="138" fill="#c2410c" stroke="none" font-size="13" text-anchor="middle" letter-spacing="4">✦ ✦ ✦</text>
+<!-- Impronte di animale decorative in sovraimpressione -->
+<div class="paw-prints-overlay" aria-hidden="true">
+    <svg viewBox="0 0 220 220" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <!-- Impronta 1 (in alto a destra) -->
+        <g transform="translate(168, 22) rotate(32)">
+            <ellipse cx="18" cy="24" rx="10" ry="8" />
+            <ellipse cx="7" cy="12" rx="3.5" ry="5" transform="rotate(-22 7 12)" />
+            <ellipse cx="14" cy="8" rx="3.5" ry="5" transform="rotate(-6 14 8)" />
+            <ellipse cx="22" cy="8" rx="3.5" ry="5" transform="rotate(8 22 8)" />
+            <ellipse cx="29" cy="12" rx="3.5" ry="5" transform="rotate(24 29 12)" />
+        </g>
+        <!-- Impronta 2 (leggermente sfalsata a sinistra) -->
+        <g transform="translate(122, 46) rotate(44) scale(0.95)">
+            <ellipse cx="18" cy="24" rx="10" ry="8" />
+            <ellipse cx="7" cy="12" rx="3.5" ry="5" transform="rotate(-22 7 12)" />
+            <ellipse cx="14" cy="8" rx="3.5" ry="5" transform="rotate(-6 14 8)" />
+            <ellipse cx="22" cy="8" rx="3.5" ry="5" transform="rotate(8 22 8)" />
+            <ellipse cx="29" cy="12" rx="3.5" ry="5" transform="rotate(24 29 12)" />
+        </g>
+        <!-- Impronta 3 (proseguimento scia) -->
+        <g transform="translate(115, 96) rotate(35) scale(0.9)">
+            <ellipse cx="18" cy="24" rx="10" ry="8" />
+            <ellipse cx="7" cy="12" rx="3.5" ry="5" transform="rotate(-22 7 12)" />
+            <ellipse cx="14" cy="8" rx="3.5" ry="5" transform="rotate(-6 14 8)" />
+            <ellipse cx="22" cy="8" rx="3.5" ry="5" transform="rotate(8 22 8)" />
+            <ellipse cx="29" cy="12" rx="3.5" ry="5" transform="rotate(24 29 12)" />
+        </g>
+        <!-- Impronta 4 (in dissolvenza verso l'interno) -->
+        <g transform="translate(68, 122) rotate(48) scale(0.85)" opacity="0.75">
+            <ellipse cx="18" cy="24" rx="10" ry="8" />
+            <ellipse cx="7" cy="12" rx="3.5" ry="5" transform="rotate(-22 7 12)" />
+            <ellipse cx="14" cy="8" rx="3.5" ry="5" transform="rotate(-6 14 8)" />
+            <ellipse cx="22" cy="8" rx="3.5" ry="5" transform="rotate(8 22 8)" />
+            <ellipse cx="29" cy="12" rx="3.5" ry="5" transform="rotate(24 29 12)" />
         </g>
     </svg>
 </div>
 
 <div class="header-container">
-    <h1><i class="fa-solid fa-compass icon-compass"></i> Giochi in Tavola <i class="fa-solid fa-map-location-dot icon-map"></i></h1>
+    <h1><i class="fa-solid fa-leaf icon-leaf"></i> Giochi in Tavola <i class="fa-solid fa-paw icon-paw"></i></h1>
     <p class="subtitle">
         Sfoglia il nostro catalogo e trova il gioco perfetto per la tua serata. Filtra per giocatori, durata o difficoltà, richiedilo al banco ed inizia subito a giocare!
     </p>
@@ -1227,7 +1253,7 @@
             if (giochiFiltrati.length === 0) {
                 container.innerHTML = `
                     <div class="no-results">
-                        <i class="fa-solid fa-compass"></i>
+                        <i class="fa-solid fa-seedling"></i>
                         <p>Nessun gioco trovato con i filtri selezionati.</p>
                     </div>
                 `;
@@ -1257,7 +1283,192 @@
             filtraEGenera();
         });
 
+        // --- Generazione continua foglie che cadono ---
+        function initFallingLeaves() {
+            const container = document.getElementById("fallingLeavesContainer");
+            if (!container) return;
+
+            const leafColors = ["#2e6f40", "#4a8c59", "#74a86e", "#b57c3a", "#9a5b25"];
+            const leafCount = 18;
+
+            for (let i = 0; i < leafCount; i++) {
+                const leaf = document.createElement("div");
+                leaf.className = "falling-leaf";
+
+                const leftPercent = Math.random() * 100;
+                const duration = 9 + Math.random() * 10; // tra 9s e 19s
+                const delay = -(Math.random() * 18); // partenza sfalsata immediata
+                const size = 16 + Math.random() * 14; // tra 16px e 30px
+                const color = leafColors[Math.floor(Math.random() * leafColors.length)];
+
+                leaf.style.left = `${leftPercent}%`;
+                leaf.style.animationDuration = `${duration}s`;
+                leaf.style.animationDelay = `${delay}s`;
+                leaf.style.width = `${size}px`;
+                leaf.style.height = `${size}px`;
+                leaf.style.color = color;
+
+                leaf.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="100%" height="100%">
+                        <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22L6.66 19.7C7.14 19.87 7.64 20 8 20C19 20 22 3 22 3C21 5 14 5.25 9 6.25C4 7.25 2 11.5 2 13.5C2 15.5 3.75 17.25 3.75 17.25C7 8 17 8 17 8Z" />
+                    </svg>
+                `;
+
+                container.appendChild(leaf);
+            }
+        }
+
+        // --- Generazione a rotazione di animali che attraversano la pagina ---
+        function initRoamingAnimals() {
+            const container = document.getElementById("roamingAnimalsContainer");
+            if (!container) return;
+
+            const animals = [
+                {
+                    name: "Coniglietto",
+                    type: "hop",
+                    size: 54,
+                    area: "ground",
+                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="24" cy="18" rx="4.5" ry="14" transform="rotate(-14 24 18)" fill="#d6c7b2"/>
+                        <ellipse cx="24" cy="18" rx="2.2" ry="10" transform="rotate(-14 24 18)" fill="#f4b8b8"/>
+                        <ellipse cx="32" cy="17" rx="4.5" ry="14" transform="rotate(6 32 17)" fill="#e6dac8"/>
+                        <ellipse cx="32" cy="17" rx="2.2" ry="10" transform="rotate(6 32 17)" fill="#f4b8b8"/>
+                        <circle cx="15" cy="44" r="6" fill="#ffffff"/>
+                        <ellipse cx="30" cy="43" rx="14" ry="11" fill="#e6dac8"/>
+                        <circle cx="43" cy="34" r="9.5" fill="#e6dac8"/>
+                        <circle cx="46" cy="32" r="1.8" fill="#1c3124"/>
+                        <circle cx="52" cy="35" r="2" fill="#f49797"/>
+                        <ellipse cx="38" cy="52" rx="6" ry="3.5" fill="#d6c7b2"/>
+                    </svg>`
+                },
+                {
+                    name: "Volpe",
+                    type: "hop",
+                    size: 66,
+                    area: "ground",
+                    svg: `<svg viewBox="0 0 80 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 42C4 34 12 28 22 33C25 35 26 41 20 45C14 48 10 46 8 42Z" fill="#e06d26"/>
+                        <path d="M8 42C5 37 8 33 13 33C14 37 13 42 8 42Z" fill="#fff7ed"/>
+                        <ellipse cx="38" cy="42" rx="16" ry="10" fill="#e06d26"/>
+                        <path d="M48 20L52 10L57 21Z" fill="#e06d26"/>
+                        <path d="M58 20L63 10L66 22Z" fill="#c25617"/>
+                        <ellipse cx="58" cy="30" rx="11" ry="9" fill="#e06d26"/>
+                        <path d="M52 33C56 38 65 38 69 32C65 39 55 39 52 33Z" fill="#fff7ed"/>
+                        <circle cx="62" cy="28" r="1.8" fill="#1c3124"/>
+                        <circle cx="69" cy="31" r="2.2" fill="#1c3124"/>
+                        <rect x="28" y="48" width="4" height="9" rx="2" fill="#3b2618"/>
+                        <rect x="44" y="48" width="4" height="9" rx="2" fill="#3b2618"/>
+                    </svg>`
+                },
+                {
+                    name: "Riccio",
+                    type: "hop",
+                    size: 50,
+                    area: "ground",
+                    svg: `<svg viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 38C10 22 22 14 36 14C44 14 48 20 50 28L10 38Z" fill="#6b4423"/>
+                        <path d="M14 26L10 20M22 20L20 13M31 17L32 10M40 19L44 13" stroke="#4a2e16" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M36 24C46 24 56 30 58 36C56 41 44 43 32 42C24 41 14 41 12 38C12 30 24 24 36 24Z" fill="#d9b38c"/>
+                        <circle cx="48" cy="32" r="2" fill="#1c3124"/>
+                        <circle cx="58" cy="36" r="2.3" fill="#2c1a0e"/>
+                        <ellipse cx="22" cy="43" rx="4" ry="2.5" fill="#8c5e35"/>
+                        <ellipse cx="38" cy="43" rx="4" ry="2.5" fill="#8c5e35"/>
+                    </svg>`
+                },
+                {
+                    name: "Farfalla",
+                    type: "flutter",
+                    size: 46,
+                    area: "sky",
+                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="24" cy="24" rx="12" ry="15" transform="rotate(-20 24 24)" fill="#f59e0b"/>
+                        <ellipse cx="22" cy="41" rx="9" ry="11" transform="rotate(15 22 41)" fill="#fbbf24"/>
+                        <ellipse cx="40" cy="24" rx="12" ry="15" transform="rotate(20 40 24)" fill="#ea580c"/>
+                        <ellipse cx="42" cy="41" rx="9" ry="11" transform="rotate(-15 42 41)" fill="#f59e0b"/>
+                        <circle cx="23" cy="22" r="3" fill="#fef3c7"/>
+                        <circle cx="41" cy="22" r="3" fill="#fef3c7"/>
+                        <rect x="30.5" y="16" width="3" height="32" rx="1.5" fill="#3b2618"/>
+                        <path d="M31 16C28 11 25 10 24 11M33 16C36 11 39 10 40 11" stroke="#3b2618" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>`
+                },
+                {
+                    name: "Uccellino",
+                    type: "flutter",
+                    size: 48,
+                    area: "sky",
+                    svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 34L22 29L20 39Z" fill="#2e6f40"/>
+                        <ellipse cx="32" cy="34" rx="14" ry="11" fill="#3b82f6"/>
+                        <path d="M26 37C31 43 41 42 44 35C40 40 31 40 26 37Z" fill="#fde047"/>
+                        <circle cx="42" cy="27" r="8.5" fill="#3b82f6"/>
+                        <path d="M50 26L58 29L50 31Z" fill="#f97316"/>
+                        <circle cx="44" cy="25.5" r="1.8" fill="#1c3124"/>
+                        <path d="M25 32C30 27 36 28 38 33C33 35 28 35 25 32Z" fill="#1d4ed8"/>
+                    </svg>`
+                }
+            ];
+
+            let currentIndex = Math.floor(Math.random() * animals.length);
+
+            function spawnNextAnimal() {
+                const animal = animals[currentIndex];
+                currentIndex = (currentIndex + 1) % animals.length;
+
+                const wrapper = document.createElement("div");
+                wrapper.className = `roaming-animal ${animal.type}`;
+                wrapper.style.width = `${animal.size}px`;
+                wrapper.style.height = `${animal.size}px`;
+
+                // Direzione casuale: da sinistra a destra oppure da destra a sinistra
+                const leftToRight = Math.random() > 0.45;
+                // Posizione verticale: in basso per animali di terra, a mezz'aria per farfalle/uccellini
+                const topPos = animal.area === "ground"
+                    ? `${78 + Math.random() * 14}vh`
+                    : `${14 + Math.random() * 48}vh`;
+
+                wrapper.style.top = topPos;
+                wrapper.style.left = "0px";
+
+                const inner = document.createElement("div");
+                inner.className = "roaming-animal-inner";
+                inner.innerHTML = animal.svg;
+                wrapper.appendChild(inner);
+                container.appendChild(wrapper);
+
+                const durationMs = (animal.area === "ground" ? 9500 : 8500) + Math.random() * 4500;
+                const startX = leftToRight ? -90 : window.innerWidth + 90;
+                const endX = leftToRight ? window.innerWidth + 90 : -90;
+                const flipScale = leftToRight ? 1 : -1;
+
+                const anim = wrapper.animate(
+                    [
+                        { transform: `translateX(${startX}px) scaleX(${flipScale})` },
+                        { transform: `translateX(${endX}px) scaleX(${flipScale})` }
+                    ],
+                    {
+                        duration: durationMs,
+                        easing: "linear",
+                        fill: "forwards"
+                    }
+                );
+
+                anim.onfinish = () => {
+                    wrapper.remove();
+                };
+
+                // Pianifica il passaggio successivo in modo casuale
+                const nextDelay = 4500 + Math.random() * 5500;
+                setTimeout(spawnNextAnimal, nextDelay);
+            }
+
+            // Primo passaggio poco dopo l'apertura della pagina
+            setTimeout(spawnNextAnimal, 1800);
+        }
+
         // Inizializzazione
+        initFallingLeaves();
+        initRoamingAnimals();
         populateCategories();
         filtraEGenera();
     });
